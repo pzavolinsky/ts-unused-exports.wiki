@@ -17,8 +17,15 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 
 ## Tests:
 - [ ] add more unit tests (there seem to be lot of false positives)
-- [ ] add itests (use the examples, add more examples)
-- [ ] fix as needed #41 
+- [ ] add more itests (use add more examples)
+- [ ] test and iteratively fix as needed #41 (false positives)
 
 ## Issues:
 - [ ] what issues are the most important?
+
+- [ ] #34 - Maximum call stack size exceeded
+- [ ] #29 - Cannot find .d.ts file in subdirectory
+- [ ] #31 - Support exports destructured from array
+- [ ] fix import paths: #26, #37 - tsconfig aliases
+- [ ] test/fix barreling (index.ts files)
+- [ ] #30 - Add option to ignore exported names used only in same file
