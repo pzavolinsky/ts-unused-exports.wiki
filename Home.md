@@ -17,7 +17,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 
 ## Tests:
 - [ ] add more unit tests (there seem to be lot of false positives)
-- [ ] add more itests (use add more examples)
+- [ ] add more itests (add more examples)
 - [ ] test and iteratively fix as needed #41 (false positives)
 
 ## Issues:
