@@ -14,7 +14,8 @@ Welcome to the **ts-unused-exports** wiki!
 - [ ] badges to match
 
 ## Tests:
-- [ ] add more tests (there seem to be lot of false positives)
+- [ ] add more unit tests (there seem to be lot of false positives)
+- [ ] add itests (use the examples, add more examples)
 - [ ] fix as needed #41 
 
 ## Issues:
