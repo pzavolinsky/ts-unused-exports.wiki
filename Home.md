@@ -5,9 +5,9 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 # Roadmap:
 - [x] merge the 4 PRs that were used in the fork `ts-unused-exports-updated`
 - [x] add release doc CHANGELOG.md
-- [ ] release (minor patch?)
+- [x] release (minor patch?)
 - [ ] up the TypeScript version to 3.x (recommend to have a separate release, in case this causes issues for older projects)
-- [ ] release (minor patch?)
+- [ ] release (major)
 
 ## CI build:
 - [ ] basic Travis CI
@@ -30,3 +30,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [ ] fix import paths: #26, #37 - tsconfig aliases
 - [ ] test/fix barreling (index.ts files)
 - [ ] #30 - Add option to ignore exported names used only in same file
+
+# Spikes:
+
+- [ ] spike detecting unused exports via `eslint-typescript` - #19
