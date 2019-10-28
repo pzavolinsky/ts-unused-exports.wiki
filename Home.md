@@ -16,7 +16,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [ ] badges to match
 
 ## Tests:
-- [ ] move tests to cucumber
+- [x] move tests to cucumber
 - [ ] add more unit tests (try to cover any false positives)
 - [x] add itests with `tsx` files - see https://github.com/pzavolinsky/ts-unused-exports/issues/27
 - [ ] add more itests (add more examples)
