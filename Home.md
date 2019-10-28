@@ -17,7 +17,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 
 ## Tests:
 - [ ] move tests to cucumber
-- [ ] add more unit tests (there seem to be lot of false positives)
+- [ ] add more unit tests (try to cover any false positives)
 - [x] add itests with `tsx` files - see https://github.com/pzavolinsky/ts-unused-exports/issues/27
 - [ ] add more itests (add more examples)
 - [ ] test and iteratively fix as needed #41 (false positives)
