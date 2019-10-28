@@ -1,6 +1,6 @@
 Welcome to the **ts-unused-exports** wiki!
 
-Contributions are welcome - for inspiration, see our [open issues](https://github.com/pzavolinsky/ts-unused-exports/issues).
+Contributions are welcome - for inspiration, see our [open issues](https://github.com/pzavolinsky/ts-unused-exports/issues) or our roadmap below.
 
 # Roadmap:
 - [x] merge the 4 PRs that were used in the fork `ts-unused-exports-updated`
