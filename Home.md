@@ -6,8 +6,8 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] merge the 4 PRs that were used in the fork `ts-unused-exports-updated`
 - [x] add release doc CHANGELOG.md
 - [x] release (minor patch?)
-- [ ] up the TypeScript version to 3.x (recommend to have a separate release, in case this causes issues for older projects)
-- [ ] release (major)
+- [x] up the TypeScript version to 3.x (recommend to have a separate release, in case this causes issues for older projects)
+- [x] release (major)
 
 ## CI build:
 - [ ] basic Travis CI
@@ -16,10 +16,15 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [ ] badges to match
 
 ## Tests:
+- [ ] move tests to cucumber
 - [ ] add more unit tests (there seem to be lot of false positives)
 - [ ] add itests with `tsx` files - see https://github.com/pzavolinsky/ts-unused-exports/issues/27
 - [ ] add more itests (add more examples)
 - [ ] test and iteratively fix as needed #41 (false positives)
+
+## Tools:
+- [ ] fix linting 
+- [ ] replace tslint with eslint-typescript 
 
 ## Issues:
 - [ ] what issues are the most important?
