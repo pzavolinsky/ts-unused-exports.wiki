@@ -26,6 +26,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [ ] fix linting 
 - [ ] replace tslint with eslint-typescript 
 - [ ] add prettier
+- [ ] lint-staged
 
 ## Issues:
 - [ ] what issues are the most important?
