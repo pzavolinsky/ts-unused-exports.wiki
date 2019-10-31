@@ -9,7 +9,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] up the TypeScript version to 3.x (recommend to have a separate release, in case this causes issues for older projects)
 - [x] release (major)
 
-- [ ] Make exit code follow eslint pconvention
+- [ ] Make exit code follow eslint convention
 https://github.com/pzavolinsky/ts-unused-exports/issues/60
 
 - [ ] allow parse of d.ts files
