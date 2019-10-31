@@ -23,9 +23,9 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [ ] test and iteratively fix as needed #41 (false positives)
 
 ## Tools:
-- [ ] fix linting 
-- [ ] replace tslint with eslint-typescript 
-- [ ] add prettier
+- [x] fix linting 
+- [x] replace tslint with eslint-typescript 
+- [x] add prettier
 - [ ] lint-staged
 
 ## Issues:
