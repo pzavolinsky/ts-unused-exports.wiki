@@ -43,7 +43,7 @@ https://github.com/pzavolinsky/ts-unused-exports/issues/59
 - [ ] [#31](https://github.com/pzavolinsky/ts-unused-exports/issues/31) - Support exports destructured from array
 - [x] fix import paths: [#26](https://github.com/pzavolinsky/ts-unused-exports/issues/26), [#37](https://github.com/pzavolinsky/ts-unused-exports/issues/37) - tsconfig aliases
 - [x] test/fix barreling (index.ts files)
-- [ ] Support dynamic imports [13](https://github.com/pzavolinsky/ts-unused-exports/issues/13)
+- [ ] [13](https://github.com/pzavolinsky/ts-unused-exports/issues/13) Support dynamic imports
 - [ ] [#30](https://github.com/pzavolinsky/ts-unused-exports/issues/30) - Add option to ignore exported names used only in same file
 
 # Spikes:
