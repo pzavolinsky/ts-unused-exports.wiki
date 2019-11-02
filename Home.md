@@ -24,7 +24,7 @@ https://github.com/pzavolinsky/ts-unused-exports/issues/59
 ## Tests:
 - [x] move tests to cucumber
 - [ ] add more unit tests (try to cover any false positives)
-- [x] add itests with `tsx` files - see https://github.com/pzavolinsky/ts-unused-exports/issues/27
+- [x] add itests with `tsx` files - see [#27](https://github.com/pzavolinsky/ts-unused-exports/issues/27)
 - [ ] add more itests (add more examples)
 - [ ] test and iteratively fix as needed #41 (false positives)
 
