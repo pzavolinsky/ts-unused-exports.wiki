@@ -9,16 +9,16 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] up the TypeScript version to 3.x (recommend to have a separate release, in case this causes issues for older projects)
 - [x] release (major)
 
-- [ ] Make exit code follow eslint convention
+- [ ] [in progress] Make exit code follow eslint convention
 https://github.com/pzavolinsky/ts-unused-exports/issues/60
 
-- [ ] allow parse of d.ts files
+- [ ] [in progress] allow parse of d.ts files
 https://github.com/pzavolinsky/ts-unused-exports/issues/59
 
 ## CI build:
 - [ ] basic Travis CI
 - [ ] Travis CI publishing to npm
-- [ ] Code coverage
+- [ ] [in progress] Code coverage
 - [ ] badges to match
 
 ## Tests:
@@ -38,11 +38,11 @@ https://github.com/pzavolinsky/ts-unused-exports/issues/59
 ## Issues:
 - [ ] what issues are the most important?
 
-- [ ] #34 - Maximum call stack size exceeded
-- [ ] #29 - Cannot find .d.ts file in subdirectory
+- [ ] [fixed?]#34 - Maximum call stack size exceeded
+- [ ] [fixed?] #29 - Cannot find .d.ts file in subdirectory
 - [ ] #31 - Support exports destructured from array
 - [ ] fix import paths: #26, #37 - tsconfig aliases
-- [ ] test/fix barreling (index.ts files)
+- [x] test/fix barreling (index.ts files)
 - [ ] #30 - Add option to ignore exported names used only in same file
 
 # Spikes:
