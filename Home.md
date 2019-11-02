@@ -10,10 +10,10 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] release (major)
 
 - [ ] [in progress] Make exit code follow eslint convention
-https://github.com/pzavolinsky/ts-unused-exports/issues/60
+[#60](https://github.com/pzavolinsky/ts-unused-exports/issues/60)
 
 - [ ] [in progress] allow parse of d.ts files
-https://github.com/pzavolinsky/ts-unused-exports/issues/59
+[#59](https://github.com/pzavolinsky/ts-unused-exports/issues/59)
 
 ## CI build:
 - [ ] basic Travis CI
