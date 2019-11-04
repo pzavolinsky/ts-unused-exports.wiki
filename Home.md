@@ -33,7 +33,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] replace tslint with eslint-typescript 
 - [x] add prettier
 - [ ] script npm publish with changelog update
-- [ ] add CONTRIBUTING.md [#75](https://github.com/pzavolinsky/ts-unused-exports/issues/75)
+- [in progress] add CONTRIBUTING.md [#75](https://github.com/pzavolinsky/ts-unused-exports/issues/75)
 - [ ] lint-staged
 
 ## Issues:
