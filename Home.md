@@ -9,16 +9,16 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] up the TypeScript version to 3.x (recommend to have a separate release, in case this causes issues for older projects)
 - [x] release (major)
 
-- [ ] [in progress] Make exit code follow eslint convention
+- [x] Make exit code follow eslint convention
 [#60](https://github.com/pzavolinsky/ts-unused-exports/issues/60)
 
-- [ ] [in progress] allow parse of d.ts files
+- [x] allow parse of d.ts files
 [#59](https://github.com/pzavolinsky/ts-unused-exports/issues/59)
 
 ## CI build:
 - [ ] basic Travis CI
 - [ ] Travis CI publishing to npm
-- [ ] [in progress] Code coverage
+- [x] Code coverage
 - [ ] badges to match
 
 ## Tests:
