@@ -19,12 +19,12 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] basic Travis CI
 - [ ] Travis CI publishing to npm
 - [x] Code coverage
-- [in progress] badges to match
+- [x] badges to match
 - [ ] Add `node 14` to travis yml, when it is released (May 2020?) - [ref](https://nodejs.org/en/about/releases/)
 
 ## Tests:
 - [x] move tests to cucumber
-- [in progress] add more unit tests (try to cover any false positives)
+- [x] add more unit tests (try to cover any false positives)
 - [x] add itests with `tsx` files - see [#27](https://github.com/pzavolinsky/ts-unused-exports/issues/27)
 - [ ] add more itests (add more examples)
 - [ ] test and iteratively fix as needed #41 (false positives)
@@ -34,7 +34,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] replace tslint with eslint-typescript 
 - [x] add prettier
 - [ ] script npm publish with changelog update
-- [in progress] add CONTRIBUTING.md [#75](https://github.com/pzavolinsky/ts-unused-exports/issues/75)
+- [x] add CONTRIBUTING.md [#75](https://github.com/pzavolinsky/ts-unused-exports/issues/75)
 - [ ] lint-staged
 
 ## Issues:
