@@ -12,7 +12,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [x] Make exit code follow eslint convention
 [#60](https://github.com/pzavolinsky/ts-unused-exports/issues/60)
 
-- [x] allow parse of d.ts files
+- [in progress] allow parse of d.ts files
 [#59](https://github.com/pzavolinsky/ts-unused-exports/issues/59)
 
 ## CI build:
