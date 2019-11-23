@@ -40,8 +40,8 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 ## Issues:
 - [ ] what issues are the most important?
 
-- [ ] [fixed?] [#34](https://github.com/pzavolinsky/ts-unused-exports/issues/34) - Maximum call stack size exceeded
-- [ ] [fixed?] [#29](https://github.com/pzavolinsky/ts-unused-exports/issues/29) - Cannot find .d.ts file in subdirectory
+- [x] [fixed?] [#34](https://github.com/pzavolinsky/ts-unused-exports/issues/34) - Maximum call stack size exceeded
+- [x] [fixed?] [#29](https://github.com/pzavolinsky/ts-unused-exports/issues/29) - Cannot find .d.ts file in subdirectory
 - [ ] [#31](https://github.com/pzavolinsky/ts-unused-exports/issues/31) - Support exports destructured from array
 - [x] fix import paths: [#26](https://github.com/pzavolinsky/ts-unused-exports/issues/26), [#37](https://github.com/pzavolinsky/ts-unused-exports/issues/37) - tsconfig aliases
 - [x] test/fix barreling (index.ts files)
