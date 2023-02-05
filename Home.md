@@ -20,7 +20,7 @@ Contributions are welcome - for inspiration, see our [open issues](https://githu
 - [ ] Travis CI publishing to npm
 - [x] Code coverage
 - [x] badges to match
-- [ ] Add `node 14` to travis yml, when it is released (May 2020?) - [ref](https://nodejs.org/en/about/releases/)
+- [x] Add `node 14` to travis yml, when it is released (May 2020?) - [ref](https://nodejs.org/en/about/releases/)
 
 ## Tests:
 - [x] move tests to cucumber
