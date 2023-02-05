@@ -1,0 +1,54 @@
+[2023 Feb]
+
+1. In the PR to release, prepare for deploy to npm:
+
+- bump the package.json AND package-lock.json to the next version
+- add entry to CHANGELOG.md for that version
+
+2. Via github, merge the PR to master
+
+- github action will build master and run tests
+
+If OK, then continue.
+
+3. Use local test harness to get latest version:
+
+```
+cd example/library-usage-via-TypeScript
+npm i ts-unused-exports@latest
+```
+
+Test it:
+
+```
+./execute.sh
+```
+
+Take a copy of the package-json file:
+```
+cp node_modules/ts-unused-exports/package.json ./temp/tsu-pj.json
+```
+
+4. Use the github action to deploy to npm
+
+5.  Use local test harness to check the package-lock.json only contains intended changes:
+
+```
+cd example/library-usage-via-TypeScript
+npm i ts-unused-exports@latest
+```
+
+Test it:
+
+```
+./execute.sh
+```
+
+Compare the package-json file to the copy made earlier:
+```
+diff ./temp/tsu-pj.json  node_modules/ts-unused-exports/package.json
+```
+
+The differences should normally only be the version number (and the _resolved, _integrity and _from fields).
+
+If all is OK, then you have successfully released.
