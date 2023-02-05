@@ -1,3 +1,5 @@
+* * * These notes can be ignored by almost all contributors. They are for main collaborators who need to perform a release * * *
+
 [2023 Feb]
 
 1. In the PR to release, prepare for deploy to npm:
@@ -26,7 +28,7 @@ Test it:
 
 Take a copy of the package-json file:
 ```
-cp node_modules/ts-unused-exports/package.json ./temp/tsu-pj.json
+cp node_modules/ts-unused-exports/package.json ./tsu-pj.json
 ```
 
 4. Use the github action to deploy to npm
@@ -46,7 +48,7 @@ Test it:
 
 Compare the package-json file to the copy made earlier:
 ```
-diff ./temp/tsu-pj.json  node_modules/ts-unused-exports/package.json
+diff ./tsu-pj.json  node_modules/ts-unused-exports/package.json
 ```
 
 The differences should normally only be the version number (and the _resolved, _integrity and _from fields).
