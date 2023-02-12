@@ -1,4 +1,4 @@
-* * * These notes can be ignored by almost all contributors. They are for main collaborators who need to perform a release * * *
+* 🎶 _These notes can be ignored by almost all contributors. They are for main collaborators who need to perform a release_ 🎶
 
 [2023 Feb]
 
