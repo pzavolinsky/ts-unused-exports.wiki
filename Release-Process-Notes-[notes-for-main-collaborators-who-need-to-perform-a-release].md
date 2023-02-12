@@ -4,12 +4,13 @@
 
 1. In the PR to release, prepare for deploy to npm:
 
-- bump the package.json AND package-lock.json to the next version
+- `npm run bump` this bumps the package.json AND package-lock.json to the next version
 - add entry to CHANGELOG.md for that version
+- commit and push
 
 2. Via github, merge the PR to master
 
-- github action will build master and run tests
+- github action will then build master and run tests
 
 If OK, then continue.
 
@@ -53,4 +54,4 @@ diff ./tsu-pj.json  node_modules/ts-unused-exports/package.json
 
 The differences should normally only be the version number (and the _resolved, _integrity and _from fields).
 
-If all is OK, then you have successfully released.
+If all is OK, then you have successfully released 🎈.
