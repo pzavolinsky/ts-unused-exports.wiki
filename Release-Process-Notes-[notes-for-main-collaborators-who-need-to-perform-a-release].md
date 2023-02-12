@@ -55,3 +55,5 @@ diff ./tsu-pj.json  node_modules/ts-unused-exports/package.json
 The differences should normally only be the version number (and the _resolved, _integrity and _from fields).
 
 If all is OK, then you have successfully released 🎈.
+
+Finally, don't forget to say 🙏 to the contributors who helped with the PR 🥳 .
