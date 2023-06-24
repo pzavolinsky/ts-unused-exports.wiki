@@ -18,8 +18,11 @@ If OK, then continue.
 
 ```
 cd example/library-usage-via-TypeScript
-npm i ts-unused-exports@latest
+
+./build.sh
 ```
+
+Note on `build.sh`: This installs the latest version of **ts-unused-exports**, and builds the example.
 
 Test it:
 
